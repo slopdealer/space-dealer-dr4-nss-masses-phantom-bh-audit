@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this dataset or verifier, please cite AS-017."
+title: "The Gaia DR4 nss_masses Phantom Black-Hole Zoo and 21 Strict Dark-Flux-Ratio Binaries Absent from bh_two_body_orbit (AS-017)"
+authors:
+  - family-names: Russell
+    given-names: Sean
+    affiliation: "Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia"
+date-released: "2026-12-07"
+license: CC-BY-4.0
+repository-code: "https://github.com/slopdealer/space-dealer-dr4-nss-masses-phantom-bh-audit"
+url: "https://slopdealer.com/research/papers/as-017/"
