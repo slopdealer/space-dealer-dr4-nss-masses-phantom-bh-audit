@@ -1,0 +1,25 @@
+{
+  "title": "The Gaia DR4 nss_masses Phantom Black-Hole Zoo: 2,474 M_sun Be-Star SB1 Artifacts, 157,764 Negative Flux Ratios, Explicit Pulsation Bugs, and 21 Strict Dark-Flux-Ratio Binaries Absent from bh_two_body_orbit (AS-017)",
+  "upload_type": "dataset",
+  "description": "Open-data reproducibility archive for Space Dealer Astronomy Study AS-017 (Slop Dealer Research Institute, Perth, WA, Australia). While Gaia Data Release 4 isolates 126 vetted compact-object orbits in its dedicated gaiadr4.bhtwobodyorbit table, the main stellar-mass catalog gaiadr4.nssmasses (4,323,300 rows) independently publishes 10,241 rows (9,160 unique stars) with companion lower mass bounds m2lower >= 2.0 Msun, including 2,944 above 3.0 Msun, 772 above 5.0 Msun, 166 above 10.0 Msun, and 19 above 50.0 Msun, peaking at an extraordinary 2,474.4 Msun. Auditing every single one of those 10,241 rows alongside all 495,506 non-null fluxratio values across the full 4.32M-row nssmasses table uncovers four major systematic contamination channels plus a clean harvest of 21 strictly dark AstroSpectroSB1 and Orbital binaries absent from bhtwobodyorbit. 1. Impossible 50 to 2,474 Msun SB1 IMBHs and a p = 5.44 x 10^-30 hot-star RVS Paschen-line trap: Every single row with m2lower >= 50 Msun (19 / 19 = 100%) is an SB1 (or duplicated EclipsingBinary) solution with zero astrometric Orbital or AstroSpectroSB1 corroboration. The top two claims are BE|GCAS emission-line Be stars (DR4 3032784851342772608 at 2,474.4 Msun, Teff = 23,582 K; DR4 5410232558883903104 at 1,703.0 Msun, Teff = 20,549 K), followed by a 749.7 Msun eclipsing hot star (DR4 5598160326086660224) and unflagged F/A stars with unphysical K1 = 183 to 295 km/s (296.4 and 193.5 Msun, flag = NULL). Across all SB1 rows, the fraction of hot primaries (Teff >= 7,000 K, where Gaia RVS transitions from sharp Ca II infrared triplet lines to broad. Full interactive paper and figures: https://slopdealer.com/research/papers/as-017/",
+  "creators": [
+    {
+      "name": "Russell, Sean",
+      "affiliation": "Space Dealer, Slop Dealer Research Institute (Perth, WA, Australia)"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Gaia DR4",
+    "astronomy",
+    "open data",
+    "Space Dealer"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://slopdealer.com/research/papers/as-017/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
