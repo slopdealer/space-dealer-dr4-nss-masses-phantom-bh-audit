@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this dataset or verifier, please cite AS-017."
-title: "The Gaia DR4 nss_masses Phantom Black-Hole Zoo and 21 Strict Dark-Flux-Ratio Binaries Absent from bh_two_body_orbit (AS-017)"
+title: "Contamination of Gaia DR4 nss_masses companion masses above 2 solar masses: emission-line SB1 artefacts, pulsators, negative flux ratios and candidate dark companions (AS-017)"
 authors:
   - family-names: Russell
     given-names: Sean
