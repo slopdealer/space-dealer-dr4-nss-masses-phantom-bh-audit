@@ -2,8 +2,7 @@ cff-version: 1.2.0
 message: "If you use this dataset or verifier, please cite AS-017."
 title: "Contamination of Gaia DR4 nss_masses companion masses above 2 solar masses: emission-line SB1 artefacts, pulsators, negative flux ratios and candidate dark companions (AS-017)"
 authors:
-  - family-names: Russell
-    given-names: Sean
+  - name: "Space Dealer"
     affiliation: "Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia"
 date-released: "2026-12-09"
 license: CC-BY-4.0

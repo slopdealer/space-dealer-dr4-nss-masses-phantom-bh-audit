@@ -4,7 +4,7 @@
   "description": "Of the 10,241 Gaia DR4 nss_masses rows with a companion lower mass of at least 2 solar masses, all 19 above 50 solar masses (up to 2,474) are single-lined spectroscopic or eclipsing solutions without astrometric orbits, led by emission-line Be stars, and the pool also holds long-period pulsators, eclipsing and double-lined binaries, and two rows whose orbit solution is typed as pulsation. Across the whole table, 31.8% of flux ratios are negative, which is roughly what measurement noise gives for companions that are nearly dark, so these counts alone do not show a pipeline bias. A flux-ratio cut leaves 21 candidate dark-companion binaries, mostly giants whose masses rest on isochrones; the leading one is the carbon star HIP 44235, whose orbit was published in 2016 and whose companion is probably a white dwarf. Version 1.1.0 (2026-12-09) carries the revised title and summary. It supersedes version 1.0.0. Full paper: https://slopdealer.com/research/papers/as-017/",
   "creators": [
     {
-      "name": "Russell, Sean",
+      "name": "Space Dealer",
       "affiliation": "Space Dealer, Slop Dealer Research Institute (Perth, WA, Australia)"
     }
   ],

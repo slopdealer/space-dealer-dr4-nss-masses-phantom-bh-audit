@@ -2,7 +2,7 @@
 
 > **Wording revised 9 December 2026.** The title and summary now state what was measured and credit earlier work. Earlier archived versions keep the title they were published under.
 
-Author: Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)
+Author: Space Dealer (Slop Dealer Research Institute, Perth, WA, Australia)
 
 ## Summary of Findings
 
